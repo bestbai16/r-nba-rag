@@ -1,10 +1,7 @@
 # r/nba Fan Sentiment RAG
 
 Track how fan narratives change across trades, games, and player storylines on `r/nba` with a lightweight retrieval-augmented generation pipeline.
-
-## Why this project
-
-This project is designed as a portfolio-ready RAG application for sports discourse analysis. It combines:
+ RAG application for sports discourse analysis. It combines:
 
 - retrieval over Reddit submissions and comments
 - metadata filtering by season, team, player, and date
